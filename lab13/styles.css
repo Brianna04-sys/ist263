@@ -121,3 +121,16 @@ form input[type="submit"]:hover {
     display: none;
   }
 }
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: #222222;
+  color: #FFFFFF;
+  padding: 0.5rem 1rem;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+}
